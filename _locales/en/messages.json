@@ -1,0 +1,13 @@
+{
+  "app_name": { "message": "QR Reader" },
+  "app_desc": { "message": "Capture a screen region and detect QR codes." },
+
+  "btn_start": { "message": "Start Screenshot" },
+  "modal_title": { "message": "QR Code Detected" },
+  "modal_desc": { "message": "Detected content:" },
+  "modal_open": { "message": "Open" },
+  "modal_scan": { "message": "Scan" },
+  "modal_cancel": { "message": "Cancel" },
+
+  "toast_no_qr": { "message": "No QR code detected." }
+}

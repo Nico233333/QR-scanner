@@ -1,0 +1,87 @@
+/* 灰幕层容器 */
+#qr-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  cursor: crosshair;
+}
+
+/* 四块遮罩 */
+.qr-mask {
+  position: fixed;
+  background: rgba(0,0,0,0.35);
+  pointer-events: none;
+  z-index: 2147483647;
+}
+
+/* 选区矩形 */
+.selection-box {
+  position: fixed;
+  border: 2px solid #fff;
+  background: transparent;
+  border-radius: 6px;
+  z-index: 2147483648;
+}
+
+/* 工具栏 */
+.qr-toolbar {
+  position: absolute;
+  display: flex;
+  gap: 8px;
+  transform: translate(8px, 8px);
+  z-index: 2147483649;
+}
+
+/* Modal */
+.qr-modal {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0.95);
+  background: rgba(18,22,28,0.92);
+  padding: 16px;
+  border-radius: 12px;
+  color: #fff;
+  min-width: 300px;
+  z-index: 2147483650;
+  opacity: 0;
+  transition: 150ms ease;
+}
+
+.qr-modal.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.qr-modal .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+/* 按钮 */
+.qr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  line-height: 1;
+}
+
+.qr-btn.primary {
+  background: linear-gradient(90deg, #06b6d4, #7c3aed);
+  border: none;
+}
+
+.qr-btn:hover {
+  transform: translateY(-2px);
+}

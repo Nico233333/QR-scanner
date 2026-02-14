@@ -1,0 +1,13 @@
+{
+  "app_name": { "message": "QRリーダー" },
+  "app_desc": { "message": "画面の一部を選択してQRコードを読み取ります。" },
+
+  "btn_start": { "message": "スクリーンショット開始" },
+  "modal_title": { "message": "QRコードを検出しました" },
+  "modal_desc": { "message": "検出内容：" },
+  "modal_open": { "message": "開く" },
+  "modal_scan": { "message": "スキャン" },
+  "modal_cancel": { "message": "キャンセル" },
+
+  "toast_no_qr": { "message": "QRコードが検出されませんでした。" }
+}

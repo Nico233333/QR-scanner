@@ -1,0 +1,13 @@
+{
+  "app_name": { "message": "二维码识别器" },
+  "app_desc": { "message": "选择屏幕区域并自动识别二维码。" },
+
+  "btn_start": { "message": "开始截图" },
+  "modal_title": { "message": "识别到二维码" },
+  "modal_desc": { "message": "识别内容：" },
+  "modal_open": { "message": "打开" },
+  "modal_scan": { "message": "扫描" },
+  "modal_cancel": { "message": "取消" },
+
+  "toast_no_qr": { "message": "未识别到二维码。" }
+}

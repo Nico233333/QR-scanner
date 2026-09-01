@@ -7,12 +7,29 @@
 </head>
 
 <body>
-  <h1 id="title"></h1>
-  <p id="desc"></p>
+  <div class="popup-root">
+    <header class="popup-header">
+      <div class="icon-pill">
+        <span class="icon-qr">
+          <span></span><span></span><span></span><span></span>
+        </span>
+      </div>
+      <div class="heading-group">
+        <h1 id="title"></h1>
+        <p id="desc"></p>
+      </div>
+    </header>
 
-  <button id="start" class="qr-btn primary">
-    <span id="btn-text"></span>
-  </button>
+    <main class="popup-main">
+      <button id="start" class="qr-btn primary">
+        <span id="btn-text"></span>
+      </button>
+    </main>
+
+    <footer class="popup-footer">
+      <span class="hint-text">在当前页面中选择区域以识别二维码</span>
+    </footer>
+  </div>
 
   <script src="popup.js"></script>
 </body>
